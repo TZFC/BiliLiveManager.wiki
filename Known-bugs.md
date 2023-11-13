@@ -1,0 +1,1 @@
+- [ ] Have to start connection when not streaming - SQL bad response handling
