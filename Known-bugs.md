@@ -1,1 +1,2 @@
 - [ ] Have to start connection when not streaming - SQL bad response handling
+- [ ] Multiple LIVE event triggered - maybe bug in bilibili-api-python? [issue raised](https://github.com/Nemo2011/bilibili-api/issues/563#issuecomment-1808285903)
