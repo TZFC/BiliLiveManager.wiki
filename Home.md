@@ -59,8 +59,8 @@ danmu 记录订阅直播间的所有弹幕
 
 ## Utils
 ### Summarizer.py
-def summarize(room_id: int, roomConfig: dict) -> (str, str, datetime.datetime, datetime.datetime):
+`def summarize(room_id: int, roomConfig: dict) -> (str, str, datetime.datetime, datetime.datetime):`
 ### EmailSender.py
-async def send_mail_async(sender:str, to:list[str], subject:str, text:str, textType='plain'):
+`async def send_mail_async(sender:str, to:list[str], subject:str, text:str, textType='plain'):`
 ### CredentialGetter.py
-def getCredential(user: str) -> Credential:
+`def getCredential(user: str) -> Credential:`
