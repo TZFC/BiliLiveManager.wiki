@@ -57,7 +57,7 @@ danmu 记录订阅直播间的所有弹幕
     * update
 * 重启 master.py
 
-## Utils
+## Utils EC2 ~/BiliLiveManager/
 ### Summarizer.py
 `def summarize(room_id: int, roomConfig: dict) -> (str, str, datetime.datetime, datetime.datetime):`
 ### EmailSender.py
