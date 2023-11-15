@@ -1,6 +1,6 @@
 Roadmap:
 - [x] Send LiveStart email
-- [ ] Include thumbnail in LiveStart Email
+- [x] Include thumbnail in LiveStart Email
 - [x] Send Ludeng email
 - [x] Ban user on keyword
 - [ ] Unban user on Gift
@@ -8,7 +8,7 @@ Roadmap:
 - [ ] Include ?? and haha frequency cluster timestamps in Ludeng Email
 - [x] Generate jump comment
 - [ ] Post jump comment to repo
-- [ ] Send Renqi reminders
+- [x] Send Renqi reminders
 - [ ] Listener check-in ranking
 - [ ] PM subscribe to service
 
