@@ -101,5 +101,18 @@
         'uid': 20052482, 
         'uname': '天子方辰Channel', 
         'wealth_level': 43}}}
-
+```
+### LIVE
+```
+{'room_display_id': '23808442', 
+ 'room_real_id': 23808442, 
+ 'type': 'LIVE', 
+ 'data': {'cmd': 'LIVE', 
+          'live_key': '426964352481577402', 
+          'voice_background': '', 
+          'sub_session_key': 
+          '426964352481577402sub_time:1700119502', 
+          'live_platform': 'pc_link', 
+          'live_model': 0, 
+          'roomid': 23808442}}
 ```
