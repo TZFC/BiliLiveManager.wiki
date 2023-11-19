@@ -11,6 +11,7 @@ Roadmap 计划:
 - [x] Send Renqi reminders 发送人气票提醒
 - [ ] Listener check-in ranking 直播间观众考勤记录
 - [ ] PM subscribe to service 私信我以即时更高设置
+- [ ] Reload Config and reconnect after live end 下播后重载设置并（用新登录信息）重连
 
 Maybe 有可能做的:
 - [ ] Advanced spam danmaku identification 更高级的片哥识别
