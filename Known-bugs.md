@@ -1,1 +1,2 @@
 - [ ] Have to start connection when not streaming - SQL bad response handling
+- [ ] Rare: 100% CPU Utilization after Summary email sent. Maybe infinite loop somewhere after send mail?
