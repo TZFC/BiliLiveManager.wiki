@@ -1,2 +1,3 @@
 - [ ] Have to start connection when not streaming - SQL bad response handling
 - [ ] Rare: 100% CPU Utilization after Summary email sent. Maybe infinite loop somewhere after send mail?
+- [ ] unban_user throws bad token. Tracking [here](https://github.com/Nemo2011/bilibili-api/issues/571#issue-2000937385)
