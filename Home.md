@@ -29,7 +29,6 @@ banned 记录被封禁的用户
 ```
 ('name', 'varchar'), 
 ('uid', 'int'), 
-('ban_id', 'int'),
 ('reason', 'varchar'), 
 ('time', 'timestamp’), 
 ('room_id', 'int')
