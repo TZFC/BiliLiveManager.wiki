@@ -1,6 +1,4 @@
 Roadmap 计划:
-- [ ] Unban user on Gift 根据送礼物解封用户 - IN PROGRESS
-- [ ] Unban user on timeout 根据时间解封用户 - IN PROGRESS
 - [ ] Include ?? and haha frequency cluster timestamps in Ludeng Email 分析？？和哈哈在弹幕中集中出现的时刻，加入到下播邮件
 - [ ] Post jump comment to repo 录播放出时发表跳转评论
 - [ ] change keyword matching to regular expression
