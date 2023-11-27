@@ -27,7 +27,6 @@ danmu 记录订阅直播间的所有弹幕
 ```
 banned 记录被封禁的用户
 ```
-('name', 'varchar'), 
 ('uid', 'int'), 
 ('reason', 'varchar'), 
 ('time', 'timestamp’), 
