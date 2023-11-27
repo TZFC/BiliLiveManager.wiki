@@ -42,27 +42,27 @@ banned 记录被封禁的用户
 ## Functions: EC2 ~/BiliLiveManager/
 ### master.py
 * @danmu.on("DANMU_MSG")
-    * Ban
-    * send to database
+    * Ban -> send to database
+    * keyword -> send to database
 * @danmu.on(“GIFT”)
-    * Unban
+    * Unban -> delete from database
 * @room.on("LIVE")
     * send start email
     * say hello
-    * set renqi to true
+    * update credentials
 * @room.on(“PREPARING”)
     * send summary email
     * store timestamped summary in database
-    * set renqi to false
 ### refreshCredentials.py
-### routine.py
+### cron jobs
 * [hourly] if renqi: send renqi reminder every hour
+* [daily] refresh credentials
 * [daily] if new video: pull summary from database then comment then remove old records in database
 ### deployer.py
 * 根据私信提供的信息生成config<room_id>.json编辑masterConfig.py
     * subscribe: (required field only, leave optionals to update)
     * update
-* 重启 master.py
+* 重启 master.py (仅添加房间需要)
 
 ## Utils: EC2 ~/BiliLiveManager/
 ### Summarizer.py
