@@ -32,6 +32,11 @@ banned 记录被封禁的用户
 ('time', 'timestamp’), 
 ('room_id', 'int')
 ```
+postProgress
+```
+('room_id', 'int'),
+('aid', 'int')
+```
 ## Configs: EC2 ~/BiliLiveManager/Configs
 [Configs/mysql.json](https://github.com/TZFC/BiliLiveManager/blob/main/Configs/mysql.json)
 
