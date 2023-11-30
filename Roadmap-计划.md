@@ -1,6 +1,5 @@
 Roadmap 计划:
 - [ ] Include ?? and haha frequency cluster timestamps in Ludeng Email 分析？？和哈哈在弹幕中集中出现的时刻，加入到下播邮件
-- [ ] Post jump comment to repo 录播放出时发表跳转评论
 - [ ] change keyword matching to regular expression
 - [ ] Listener check-in ranking 直播间观众考勤记录
 - [ ] PM subscribe to service 私信我以即时更高设置
