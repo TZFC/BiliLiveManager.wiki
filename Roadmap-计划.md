@@ -3,7 +3,7 @@ Roadmap 计划:
 - [ ] change keyword matching to regular expression
 - [ ] Listener check-in ranking 直播间观众考勤记录
 - [ ] PM subscribe to service 私信我以即时更改设置
-- [ ] Change mysql access to async
+- [ ] Change mysql access to async - Wait for aiomysql support sqlalchemy2.0
 
 Maybe 有可能做的:
 - [ ] Advanced spam danmaku identification 更高级的片哥识别
