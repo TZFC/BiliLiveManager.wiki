@@ -32,10 +32,17 @@ banned 记录被封禁的用户
 ('time', 'timestamp’), 
 ('room_id', 'int')
 ```
-postProgress
+postProgress 记录最新发表评论的录播视频
 ```
 ('room_id', 'int'),
 ('aid', 'int')
+```
+
+checkin 记录用户考勤
+```
+('uid', 'int'),
+('room_id', 'int'),
+('attend', 'int')
 ```
 ## Configs: EC2 ~/BiliLiveManager/Configs
 [Configs/mysql.json](https://github.com/TZFC/BiliLiveManager/blob/main/Configs/mysql.json)
