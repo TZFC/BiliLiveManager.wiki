@@ -43,6 +43,7 @@ checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-1
 ```
 ('uid', 'int'),
 ('room_id', 'int'),
+('slot_0', 'int'),
 ('slot_1', 'int'),
 ('slot_2', 'int'),
 ('slot_3', 'int'),
@@ -52,7 +53,6 @@ checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-1
 ('slot_7', 'int'),
 ('slot_8', 'int'),
 ('slot_9', 'int'),
-('slot_10', 'int'),
 ('count', 'int')
 ```
 ## Configs: EC2 ~/BiliLiveManager/Configs
