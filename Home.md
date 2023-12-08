@@ -38,11 +38,20 @@ postProgress 记录最新发表评论的录播视频
 ('aid', 'int')
 ```
 
-checkin 记录用户考勤
+checkin 记录用户考勤 (uid=-1 用来记录当前头位置， slot 1-10 形成环)
 ```
 ('uid', 'int'),
 ('room_id', 'int'),
-('attend', 'int')
+('slot_1', 'int'),
+('slot_2', 'int'),
+('slot_3', 'int'),
+('slot_4', 'int'),
+('slot_5', 'int'),
+('slot_6', 'int'),
+('slot_7', 'int'),
+('slot_8', 'int'),
+('slot_9', 'int'),
+('slot_10', 'int')
 ```
 ## Configs: EC2 ~/BiliLiveManager/Configs
 [Configs/mysql.json](https://github.com/TZFC/BiliLiveManager/blob/main/Configs/mysql.json)
