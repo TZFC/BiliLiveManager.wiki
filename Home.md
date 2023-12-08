@@ -52,7 +52,8 @@ checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-1
 ('slot_7', 'int'),
 ('slot_8', 'int'),
 ('slot_9', 'int'),
-('slot_10', 'int')
+('slot_10', 'int'),
+('count', 'int')
 ```
 ## Configs: EC2 ~/BiliLiveManager/Configs
 [Configs/mysql.json](https://github.com/TZFC/BiliLiveManager/blob/main/Configs/mysql.json)
