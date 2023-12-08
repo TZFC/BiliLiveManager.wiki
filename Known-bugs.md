@@ -1,3 +1,1 @@
-- [ ] Rare: 100% CPU Utilization after Summary email sent. Maybe infinite loop somewhere after send mail?
-- [ ] unban_user throws bad token. Tracking [here](https://github.com/Nemo2011/bilibili-api/issues/571#issue-2000937385)
-- [ ] refreshCredentials fails stating missing csrf_token. Fixed in dev branch of bilibili-api
+CLEAR HOORAY
