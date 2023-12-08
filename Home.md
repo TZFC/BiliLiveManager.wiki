@@ -6,7 +6,7 @@ credentials 账号登录信息
 ('bili_jct', 'varchar'), 
 ('buvid3', 'varchar'), 
 ('sessdata', 'varchar'), 
-('dedeuserid', int), 
+('dedeuserid', 'varchar'), 
 ('master', 'varchar')
 ```
 liveTime 开播下播时间记录，用于在录播放出后发评论
