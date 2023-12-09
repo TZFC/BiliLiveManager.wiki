@@ -55,6 +55,11 @@ checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-1
 ('slot_9', 'int'),
 ('count', 'int')
 ```
+blacklist 黑名单
+```
+('uid', 'int')
+```
+
 ## Configs: EC2 ~/BiliLiveManager/Configs
 [Configs/mysql.json](https://github.com/TZFC/BiliLiveManager/blob/main/Configs/mysql.json)
 
