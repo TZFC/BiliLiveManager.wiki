@@ -20,6 +20,7 @@ danmu 记录订阅直播间的所有弹幕
 ```
 ('name', 'varchar'), 
 ('uid', 'int'), 
+('type', 'varchar')
 ('text', 'varchar'), 
 (‘medal_id’, int), 
 (‘medal_level’, ‘int’), 
