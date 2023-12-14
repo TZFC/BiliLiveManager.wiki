@@ -114,7 +114,8 @@
           '426964352481577402sub_time:1700119502', 
           'live_platform': 'pc_link', 
           'live_model': 0, 
-          'roomid': 23808442}}
+          'roomid': 23808442,
+          'live_time': 1700119502}}
 ```
 ### DANMU_MSG
 ```
