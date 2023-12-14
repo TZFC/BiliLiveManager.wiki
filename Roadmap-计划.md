@@ -1,7 +1,9 @@
 Roadmap 计划:
+- [ ] 由主播弹幕指令提前触发checkin，并发弹幕反馈
+- [ ] 由主播或管理员即时更改并刷新直播间设置
+- [ ] checkin总计栏
 - [ ] Include ?? and haha frequency cluster timestamps in Ludeng Email 分析？？和哈哈在弹幕中集中出现的时刻，加入到下播邮件（使用b站新出的“大家都在说？”）
 - [ ] change keyword matching to regular expression
-- [x] Listener check-in ranking 直播间观众考勤记录 - COMPLETE 功能已完成，待美化
 - [ ] PM subscribe to service 私信我以即时更改设置
 - [ ] Change mysql access to async - Wait for aiomysql support sqlalchemy2.0
 
