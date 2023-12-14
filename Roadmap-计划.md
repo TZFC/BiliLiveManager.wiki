@@ -1,8 +1,8 @@
 Roadmap 计划:
 - [ ] 由主播弹幕指令提前触发checkin，并发弹幕反馈
 - [ ] 由主播或管理员即时更改并刷新直播间设置
-- [ ] checkin总计栏
 - [ ] repo展开空间里的合集
+- [ ] 定期（或接近容量上限）清理数据库。（或许可以放到 AWS Lambda?）
 - [ ] Include ?? and haha frequency cluster timestamps in Ludeng Email 分析？？和哈哈在弹幕中集中出现的时刻，加入到下播邮件（使用b站新出的“大家都在说？”）
 - [ ] change keyword matching to regular expression
 - [ ] PM subscribe to service 私信我以即时更改设置
