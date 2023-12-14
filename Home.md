@@ -74,7 +74,8 @@ checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-1
 ('slot_27', 'int'),
 ('slot_28', 'int'),
 ('slot_29', 'int'),
-('count', 'int')
+('count', 'int'),
+('all_time', 'int')
 ```
 blacklist 黑名单
 ```
