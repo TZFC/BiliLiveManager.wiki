@@ -4,7 +4,7 @@ Roadmap 计划:
 - [ ] repo展开空间里的合集
 - [ ] 定期（或接近容量上限）清理数据库。（或许可以放到 AWS Lambda?）
 - [ ] Host webpage on S3!
-- [ ] Include ?? and haha frequency cluster timestamps in Ludeng Email 分析？？和哈哈在弹幕中集中出现的时刻，加入到下播邮件（使用b站新出的“大家都在说？”）
+- [ ] Include ?? and haha frequency cluster timestamps in Ludeng Email 分析？？和哈哈在弹幕中集中出现的时刻，加入到下播邮件（使用b站新出的“大家都在说？” DM_INTERACTION）
 - [ ] change keyword matching to regular expression
 - [ ] PM subscribe to service 私信我以即时更改设置
 - [ ] Change mysql access to async - Wait for aiomysql support sqlalchemy2.0
