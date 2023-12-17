@@ -26,7 +26,7 @@ danmu 记录订阅直播间的所有弹幕
 (‘medal_level’, ‘int’), 
 ('time', 'timestamp’), 
 ('room_id', 'int'),
-('danmu_id', 'varchar')
+('danmu_id', 'varchar') UNIQUE
 ```
 banned 记录被封禁的用户
 ```
@@ -43,8 +43,8 @@ postProgress 记录最新发表评论的录播视频
 
 checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-10 形成环)
 ```
-('uid', 'int'),
-('room_id', 'int'),
+('uid', 'int'),       \ UNI
+('room_id', 'int'),   / QUE
 ('slot_0', 'int'),
 ('slot_1', 'int'),
 ('slot_2', 'int'),
@@ -75,7 +75,7 @@ checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-1
 ('slot_27', 'int'),
 ('slot_28', 'int'),
 ('slot_29', 'int'),
-('count', 'int'),
+('count', 'int'), AS SUM(slot_0 ... slot_29)
 ('all_time', 'int')
 ```
 blacklist 黑名单
