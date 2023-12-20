@@ -45,6 +45,7 @@ checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-1
 ```
 ('uid', 'int'),       \ UNI
 ('room_id', 'int'),   / QUE
+('name', 'varchar')
 ('slot_0', 'int'),
 ('slot_1', 'int'),
 ('slot_2', 'int'),
