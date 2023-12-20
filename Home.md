@@ -22,7 +22,7 @@ danmu 记录订阅直播间的所有弹幕
 ('uid', 'int'), 
 ('text', 'varchar'), 
 ('type', 'int'),
-(‘medal_id’, int), 
+(‘medal_id’, 'int'), 
 (‘medal_level’, ‘int’), 
 ('time', 'timestamp’), 
 ('room_id', 'int'),
