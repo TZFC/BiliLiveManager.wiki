@@ -105,11 +105,9 @@ blacklist 黑名单
 * @room.on(“PREPARING”)
     * send summary email
     * store timestamped summary in database
-### refreshCredentials.py
 ### cron jobs
 * [hourly] if renqi: send renqi reminder every hour
-* [daily] refresh credentials
-* [daily] if new video: pull summary from database then comment then remove old records in database
+* [hourly] if new video: pull summary from database then comment then remove old records in database
 ### deployer.py
 * 根据私信提供的信息生成config<room_id>.json编辑masterConfig.py
     * subscribe: (required field only, leave optionals to update)
