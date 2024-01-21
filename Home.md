@@ -6,7 +6,7 @@ credentials 账号登录信息
 ('bili_jct', 'varchar'), 
 ('buvid3', 'varchar'), 
 ('sessdata', 'varchar'), 
-('dedeuserid', 'int'), 
+('dedeuserid', 'BIGINT UNSIGNED'), 
 ('master', 'varchar')
 ```
 liveTime 开播下播时间记录，用于在录播放出后发评论
@@ -19,7 +19,7 @@ liveTime 开播下播时间记录，用于在录播放出后发评论
 danmu 记录订阅直播间的所有弹幕
 ```
 ('name', 'varchar'), 
-('uid', 'int'), 
+('uid', 'BIGINT UNSIGNED'), 
 ('text', 'varchar'), 
 ('type', 'int'),
 (‘medal_id’, 'int'), 
@@ -30,7 +30,7 @@ danmu 记录订阅直播间的所有弹幕
 ```
 banned 记录被封禁的用户
 ```
-('uid', 'int'), 
+('uid', 'BIGINT UNSIGNED'), 
 ('reason', 'varchar'), 
 ('time', 'timestamp’), 
 ('room_id', 'int')
@@ -43,7 +43,7 @@ postProgress 记录最新发表评论的录播视频
 
 checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-10 形成环)
 ```
-('uid', 'int'),       \ UNI
+('uid', 'BIGINT UNSIGNED'),       \ UNI
 ('room_id', 'int'),   / QUE
 ('name', 'varchar')
 ('slot_0', 'int'),
@@ -81,7 +81,7 @@ checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-1
 ```
 blacklist 黑名单
 ```
-('uid', 'int')
+('uid', 'BIGINT UNSIGNED')
 ```
 
 ## Configs: EC2 ~/BiliLiveManager/Configs
