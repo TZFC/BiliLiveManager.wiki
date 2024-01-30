@@ -41,7 +41,7 @@ postProgress 记录最新发表评论的录播视频
 ('aid', 'int')
 ```
 
-checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 1-10 形成环)
+checkin 记录用户考勤 (<master_uid> 用来记录当前头位置， slot 0-29 形成环)
 ```
 ('uid', 'BIGINT UNSIGNED'),       \ UNI
 ('room_id', 'int'),   / QUE
