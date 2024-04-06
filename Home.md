@@ -35,6 +35,12 @@ banned 记录被封禁的用户
 ('time', 'timestamp’), 
 ('room_id', 'int')
 ```
+banned 记录曾经被封禁过的用户
+```
+('uid', 'BIGINT UNSIGNED'), 
+('reason', 'varchar'), 
+('room_id', 'int')
+```
 postProgress 记录最新发表评论的录播视频
 ```
 ('room_id', 'int'),
