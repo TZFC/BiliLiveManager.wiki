@@ -38,7 +38,6 @@ banned 记录被封禁的用户
 banned 记录曾经被封禁过的用户
 ```
 ('uid', 'BIGINT UNSIGNED'), 
-('reason', 'varchar'), 
 ('room_id', 'int')
 ```
 postProgress 记录最新发表评论的录播视频
