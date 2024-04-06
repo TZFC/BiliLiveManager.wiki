@@ -35,7 +35,7 @@ banned 记录被封禁的用户
 ('time', 'timestamp’), 
 ('room_id', 'int')
 ```
-banned 记录曾经被封禁过的用户
+ban_history 记录曾经被封禁过的用户
 ```
 ('uid', 'BIGINT UNSIGNED'), 
 ('room_id', 'int')
