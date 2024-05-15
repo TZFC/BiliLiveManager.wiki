@@ -89,6 +89,11 @@ blacklist 黑名单
 ('uid', 'BIGINT UNSIGNED')
 ```
 
+guard 上舰记录
+```
+(room_id int, uid BIGINT UNSIGNED, username varchar(255), guard_name varchar(255), guard_num int)
+```
+
 ## Configs: EC2 ~/BiliLiveManager/Configs
 [Configs/mysql.json](https://github.com/TZFC/BiliLiveManager/blob/main/Configs/mysql.json)
 
