@@ -94,4 +94,5 @@
 {'room_display_id': '23808442', 'room_real_id': 23808442, 'type': 'CARD_MSG', 'data': {'cmd': 'CARD_MSG', 'data': {'card_type': 'daily_recommend', 'card_data': {'arouse': 600, 'interval': 3, 'msg': '快来关注我，下次直播不迷路~', 'room_id': 58977, 'source_event': 2, 'uid': 20052482}}}}
 {'room_display_id': '23808442', 'room_real_id': 23808442, 'type': 'GIFT_BOARD_RED_DOT', 'data': {'cmd': 'GIFT_BOARD_RED_DOT', 'data': {'categoryL1': '3'}}}
 {'room_display_id': '23808442', 'room_real_id': 23808442, 'type': 'CONFIRM_AUTO_FOLLOW', 'data': {'cmd': 'CONFIRM_AUTO_FOLLOW', 'data': {'type': 9, 'uid': 20052482, 'ruid': 329737}}}
+{'room_display_id': '23596840', 'room_real_id': 23596840, 'type': 'LIKE_GUIDE_USER', 'data': {'cmd': 'LIKE_GUIDE_USER', 'data': {'show_area': 0, 'like_text': '主播@你：点点赞支持一下我吧', 'uid': 1963033675, 'identities': [1], 'msg_type': 6, 'dmscore': 20}}}
 ```
