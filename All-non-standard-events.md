@@ -117,4 +117,6 @@ ttps://i0.hdslb.com/bfs/live/f0bffc05112c3521d847e017255c2c0c21fccaa1.mp4', 'sta
 son', 'state': 2, 'target_praise': 100, 'uid': 1394160176}}}
 {'room_display_id': '23808442', 'room_real_id': 23808442, 'type': 'COLLECTION_PRAISE_UPDATE_PROCESS', 'data': {'cmd': 'COLLECTION_PRAISE_UPDATE_PROCESS', 'data': {'current_praise': 20, 'current_praise_text': '20', 'icon_url': 'https://i0.hdslb.com/bfs/live/fb44b6cc32793f15eb588
 ca93d2d3fc522c31dfd.png', 'id': 133297, 'name': '积攒时刻', 'target_praise': 100, 'uid': 1394160176}}}
+{'room_display_id': '23596840', 'room_real_id': 23596840, 'type': 'PK_BATTLE_ENTRANCE', 'data': {'cmd': 'PK_BATTLE_ENTRANCE', 'timestamp': 1717171200, 'data': {'is_open': False}}}
+{'room_display_id': '5561470', 'room_real_id': 5561470, 'type': 'VOICE_CHAT_UPDATE', 'data': {'cmd': 'VOICE_CHAT_UPDATE', 'data': {'url': 'http://i0.hdslb.com/bfs/live/0bec262693039102a62b3fc4ed4c9b5d36bfd00c.png'}}}
 ```
