@@ -1,7 +1,7 @@
 Roadmap 计划:
 - [ ] 由主播或管理员即时更改并刷新直播间设置
-- [ ] 定期（或接近容量上限）清理数据库。（或许可以放到 AWS Lambda?）
-- [ ] Host webpage on S3!
+- [X] 定期（或接近容量上限）清理数据库。
+- [X] Host webpage on S3!
 - [ ] PM subscribe to service 私信我以订阅服务
 - [ ] Change mysql access to async - Wait for aiomysql support sqlalchemy2.0
 
